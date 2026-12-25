@@ -60,3 +60,7 @@ Get-ChildItem analizador\pruebas*.py | ForEach-Object { .venv\Scripts\python.exe
 
 - Guiones: [Matriz de Viralidad](https://github.com/soyenriquerocha/matriz-viralidad) de Enrique Rocha, licencia MIT ([copia](analizador/MATRIZ-LICENCIA.txt)).
 - Letra: [Outfit](https://github.com/Outfitio/Outfit-Fonts), licencia SIL OFL 1.1 ([copia](analizador/fuentes/OFL.txt)).
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Alfredo Navea. Las piezas de terceros conservan su propia licencia.
