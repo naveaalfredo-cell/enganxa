@@ -1,0 +1,24 @@
+﻿ENGANXA
+
+Abrir: doble clic en "Abrir Enganxa.cmd" y deja la ventana abierta. Se abre en http://127.0.0.1:4310
+Chat, Edición, Ideas y Guiones usan Claude Code o Codex, con la sesión abierta en este PC, y gastan los créditos de esa cuenta.
+Se elige en "Conectar IA", donde también se ve qué cuenta es. Enganxa no lleva ninguna cuenta dentro.
+
+Ideas: mira los últimos 30 días con la skill last30days (YouTube, Reddit y Hacker News). Con Apify añade TikTok e Instagram; tiene un tope de gasto por búsqueda.
+Guiones: Matriz de Viralidad de Enrique Rocha (licencia MIT, copia en analizador\MATRIZ-LICENCIA.txt).
+Edición: suelta tus tomas y pide la edición en el chat, o pulsa "Editar a mano" (sin gastar IA). Todo se ve al momento y se guarda solo.
+  Línea de tiempo: arrastra para mover, los bordes para recortar. En la imagen, arrastra, escala y gira lo que elijas.
+  Teclas: Espacio reproduce, S corta, Supr borra, Ctrl+Z deshace, Ctrl+D duplica, K fija un punto de animación, flechas avanzan un cuadro.
+  "Exportar" monta el video final; desde ahí se programa, se descarga o se abre en Cutframe.
+  Las copias de trabajo ocupan espacio en analizador\datos\edicion; se liberan al borrar el proyecto.
+Cutframe: abre Cutframe portátil para afinar a mano. Lo exportado se puede llevar al Calendario.
+Calendario: programa Instagram y TikTok con Zernio. Cuando un video sale como "Programado en Zernio" ya se puede apagar el PC.
+   También se puede conectar Meta directamente; en ese caso el PC debe estar encendido y con Enganxa abierto a la hora de publicar.
+Respuestas: alguien comenta tu palabra clave y Zernio le manda un mensaje privado (Instagram) o le contesta en público (TikTok), también con el PC apagado. Solo cuentan los comentarios hechos mientras está activa. 2.000 al mes gratis.
+Claves: las de Zernio, Apify y Meta se pegan en el panel, nunca en un chat. Quedan cifradas en este PC.
+
+Cuentas del nicho: pestaña "Cuentas", o pídelo en el chat. De TikTok, cualquiera pública; de Instagram, las profesionales (con la tuya conectada en Calendario).
+Tus datos: carpeta analizador\datos (solo en este PC). Los videos ajenos se borran al terminar cada análisis; quedan la miniatura, unos fotogramas y la transcripción.
+Usar Enganxa desde Claude Code, Codex o Antigravity: pestaña "Conectar IA". También pueden editar tus proyectos, con Enganxa abierto.
+Pruebas: pruebas.py, pruebas_calendario.py, pruebas_zernio.py, pruebas_crear.py, pruebas_respuestas.py, pruebas_reels.py y pruebas_edicion.py en analizador (python -X utf8, con el Python de la carpeta .venv)
+Si TikTok deja de responder: actualiza yt-dlp con "winget upgrade yt-dlp.yt-dlp".

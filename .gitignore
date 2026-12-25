@@ -1,0 +1,10 @@
+# Datos de cada persona: cuentas, claves cifradas y videos. Nunca se suben.
+analizador/datos/
+*.clave
+*.db
+*.db-*
+
+.venv/
+python.txt
+__pycache__/
+*.pyc
