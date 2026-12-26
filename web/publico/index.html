@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enganxa: programa tus Reels y TikToks</title>
+<meta name="description" content="Sube tu video, elige día y hora y Enganxa lo deja programado en tu Instagram y tu TikTok. Desde el navegador, sin instalar nada.">
+<link rel="canonical" href="https://enganxa.pages.dev/">
+<meta name="theme-color" content="#2B2BFF"><link rel="icon" href="/icono.svg"><link rel="stylesheet" href="/estilo.css"></head>
+<body>
+<div id="ambiente" aria-hidden="true"></div>
+<header id="tope"><a href="/" aria-label="Enganxa, inicio"><img src="/logo.svg" alt="Enganxa" width="124" height="38"></a><nav id="secciones" aria-label="Secciones" hidden><a href="#calendario">Calendario</a><a href="#respuestas">Respuestas</a><a href="#metricas">Métricas</a><a href="#ideas">Ideas</a><a href="#guiones">Guiones</a><a href="#chat">Chat</a><a href="#editor">Editor</a></nav><a class="boton" id="entrar" href="/entrar">Entrar</a><button id="salir" hidden>Salir</button></header>
+<div id="estado" role="status" hidden></div>
+<main id="portada" hidden>
+<section class="inicio"><div><h1>Tus videos salen a su hora, estés o no</h1>
+<p class="entrada">Sube el video, elige día y hora y queda programado en tu Instagram y tu TikTok. Todo desde el navegador, sin instalar nada.</p>
+<a class="boton si grande" href="/entrar">Conectar con Zernio</a>
+<p class="sub">Entras con tu cuenta de <a href="https://zernio.com" target="_blank" rel="noopener noreferrer">Zernio</a>, el servicio que publica en tus redes. Si no tienes, puedes crearla en ese momento.</p></div>
+<div class="muestra" aria-hidden="true"><div class="cuadro" id="muestra"></div><div class="leyenda"><span><i class="ig"></i>Instagram</span><span><i class="tt"></i>TikTok</span></div></div></section>
+<section><h2>Cómo funciona</h2><ol class="tres">
+<li><h3>Conecta tus redes</h3><p>Das permiso en la página de cada red. Enganxa nunca ve tus contraseñas.</p></li>
+<li><h3>Sube el video</h3><p>Escribe el texto, elige la portada y decide si es un Reel normal, un Trial Reel o un TikTok.</p></li>
+<li><h3>Elige la hora</h3><p>Se publica aunque tengas el ordenador apagado. Puedes cambiarlo o quitarlo antes de que salga.</p></li></ol></section>
+<section><h2>Además del calendario</h2><ul class="tres sin-num">
+<li><h3>Editor de video</h3><p>Suelta tus tomas y pide la edición hablando, o hazla a mano: cortes, subtítulos, textos, formas y música. El video se crea en tu navegador y pasa directo al calendario.</p></li>
+<li><h3>Respuestas automáticas</h3><p>Alguien comenta tu palabra clave en Instagram y recibe tu mensaje privado con el enlace. En TikTok, la respuesta es pública.</p></li>
+<li><h3>Métricas de tus videos</h3><p>Mira qué reels y TikToks superan lo normal en tu cuenta. También puedes mirar los reels de otras cuentas profesionales de Instagram.</p></li>
+<li><h3>Ideas y guiones</h3><p>Busca de qué se habla este mes en tu nicho y escribe guiones a partir de los videos que mejor funcionan.</p></li>
+<li><h3>Chat de estrategia</h3><p>Pregúntale por tus videos o pídele cuentas de tu nicho. Usa la IA con tu propia cuenta de OpenRouter y tú pones el tope de gasto.</p></li></ul></section>
+<section class="datos"><h2>Tus datos</h2><p>Enganxa no guarda tus videos ni tus contraseñas. Tu permiso de Zernio queda cifrado en una cookie de tu navegador, y los videos y las publicaciones se guardan en tu cuenta de Zernio. Al pulsar «Salir» se anula el permiso de ese navegador. También puedes retirarlo en Zernio, en Settings, Connected apps.</p>
+<p>Si conectas tu IA (OpenRouter) o Apify, sus claves quedan cifradas de la misma forma y se borran al salir. Para responderte, Enganxa manda a la IA lo que escribes y los textos y cifras de los videos que consulta. Tus ideas, guiones y chats se guardan solo en tu navegador, y también se borran al salir.</p>
+<p>En el editor, tus tomas y proyectos se quedan en tu navegador y se borran al salir. Si pides una edición a la IA, se le mandan unos fotogramas pequeños, el sonido para transcribirlo y lo que escribes. Si editas a mano, no se manda nada.</p>
+<p>Zernio es un servicio aparte, con sus propios planes y condiciones. Tu Instagram tiene que ser profesional (creador o empresa).</p></section>
+</main>
+<main id="vista" hidden></main>
+<dialog id="editor" aria-label="Publicación"></dialog>
+<noscript><p style="padding:24px">Enganxa necesita JavaScript para funcionar.</p></noscript>
+<script src="/brillo.js"></script><script src="/secciones.js"></script><script src="/ia.js"></script><script src="/crear.js"></script><script src="/chat.js"></script><script src="/lienzo.js"></script><script src="/plan.js"></script><script src="/mp4.js"></script><script src="/montar.js"></script><script src="/motor.js"></script><script src="/editar.js"></script><script src="/app.js"></script></body></html>

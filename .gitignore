@@ -8,3 +8,6 @@ analizador/datos/
 python.txt
 __pycache__/
 *.pyc
+
+.wrangler/
+.dev.vars

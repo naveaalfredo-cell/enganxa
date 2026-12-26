@@ -1,0 +1,7 @@
+{
+  // Enganxa en la web. Publicar: npx wrangler pages deploy (dentro de esta carpeta).
+  // Secretos del proyecto: CLIENTE y SECRETO (registro de Enganxa en Zernio) y LLAVE (32 bytes en base64, cifra las sesiones).
+  "name": "enganxa",
+  "pages_build_output_dir": "./publico",
+  "compatibility_date": "2026-12-01"
+}
