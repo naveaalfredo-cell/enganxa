@@ -1,60 +1,53 @@
 <p align="center"><img src="marca/png/logo-fondo-azul.png" alt="Enganxa" width="420"></p>
 
-Panel para crear, analizar y programar videos cortos de Instagram y TikTok. Funciona en tu PC con Windows, con tus propias cuentas y tu propia IA.
+<p align="center"><b><a href="https://enganxa.pages.dev">Abrir Enganxa</a></b></p>
+
+Crea, edita y programa videos cortos de Instagram y TikTok desde el navegador. No hay que instalar nada: cada persona entra con sus propias cuentas y usa su propia IA.
 
 ## Qué hace
 
-- **Analiza cuentas y videos:** qué se sale de lo normal en cada cuenta, cómo empieza cada video y qué se repite en los que funcionan.
-- **Edita:** línea de tiempo, subtítulos dinámicos, textos, formas, transiciones y animación. Se edita a mano o pidiéndolo en un chat.
-- **Da ideas y escribe guiones** a partir de lo que se comenta en los últimos 30 días y de tus propios datos.
-- **Programa publicaciones** en Instagram (también Trial Reels) y TikTok.
-- **Responde comentarios** con una palabra clave: mensaje privado en Instagram y respuesta pública en TikTok.
-- **Se conecta por MCP** a Claude Code, Codex y Antigravity.
+- **Calendario:** programa publicaciones en Instagram (también Trial Reels) y TikTok.
+- **Respuestas:** alguien comenta una palabra clave y recibe un mensaje privado en Instagram o una respuesta pública en TikTok.
+- **Métricas:** qué videos se salen de lo normal en tus cuentas y en otras de Instagram.
+- **Ideas y guiones** a partir de lo que se publica en tu nicho.
+- **Chat** para preguntar por tus videos, pedir ganchos o buscar cuentas parecidas.
+- **Editor de video:** pide la edición en un chat o hazla a mano, con línea de tiempo, subtítulos dinámicos, textos, formas, transiciones y animación.
 
-## Instalar
+## Empezar
 
-Necesitas Windows 10 u 11 actualizado, internet y `winget`, que ya viene en Windows (si falta, instala «Instalador de aplicación» desde Microsoft Store). La primera vez descarga varios cientos de MB; con tarjeta NVIDIA, más de 1 GB.
+1. Abre [enganxa.pages.dev](https://enganxa.pages.dev) y pulsa **Conectar con Zernio**.
+2. Conecta tu Instagram y tu TikTok. El Instagram tiene que ser profesional.
+3. Para usar la IA, pulsa **Conectar mi IA** en Ideas, Guiones, Chat o Editor.
 
-1. Descarga el proyecto: botón verde **Code**, **Download ZIP**, y descomprímelo en una carpeta tuya.
-2. Haz doble clic en **`Instalar.cmd`**. Si falta alguno, instala Python 3.12, FFmpeg y yt-dlp. Windows puede avisar de que el archivo viene de internet: «Más información», «Ejecutar de todas formas».
-3. Haz doble clic en **`Abrir Enganxa.cmd`** y deja esa ventana abierta. El panel se abre en `http://127.0.0.1:4310`.
-
-La primera transcripción descarga también el modelo de voz (unos 1,6 GB).
-
-## Conectar tus cuentas
-
-Todo se conecta desde el panel. Cada persona usa las suyas; el proyecto no trae ninguna.
-
-| Para | Necesitas | Dónde |
+| Servicio | Para qué | Quién paga |
 |---|---|---|
-| Chat, ideas, guiones y edición con IA | [Claude Code](https://code.claude.com/docs/en/setup) o [Codex](https://developers.openai.com/codex/cli), instalado y con tu sesión abierta. Gasta los créditos de tu cuenta | Conectar IA |
-| Publicar, responder comentarios y analizar Instagram | Cuenta de [Zernio](https://zernio.com). Tu Instagram tiene que ser profesional | Calendario |
-| Ideas | La skill [last30days](https://github.com/mvanhorn/last30days-skill). Con [Node.js](https://nodejs.org): `npx skills add mvanhorn/last30days-skill -g -y -a claude-code` | Ideas |
-| Ideas de TikTok e Instagram (opcional) | Token de [Apify](https://apify.com) | Ideas |
+| [Zernio](https://zernio.com) | Entrar, publicar, responder y ver métricas | Tú, según su plan |
+| [OpenRouter](https://openrouter.ai) | La IA y la transcripción de la voz | Tú, por uso y con el tope que elijas |
+| [Apify](https://apify.com) (opcional) | Leer videos públicos de TikTok e Instagram | Tú, según su plan |
 
-Analizar cuentas públicas de TikTok y editar a mano funciona sin conectar nada. Zernio, Apify, Claude y Codex son servicios de terceros con sus propios precios y límites.
+Son servicios de terceros, con sus propios precios y límites. Editar a mano no gasta IA.
+
+## Límites del editor
+
+- Para exportar hace falta Chrome o Edge, con la página abierta hasta que termine.
+- Cada toma admite hasta 700 MB (300 en el móvil) y 15 minutos. El video final, 5 minutos.
+- Los proyectos se guardan solo en tu navegador y se borran al pulsar **Salir**. Descarga lo que quieras conservar.
 
 ## Privacidad
 
-- Tus cuentas, videos y claves se guardan en `analizador/datos`, en tu PC. Git ignora esa carpeta: no la compartas ni la subas.
-- Las claves quedan cifradas con tu usuario de Windows. Pégalas solo en el panel, nunca en un chat ni en un archivo.
-- El panel solo se puede abrir desde tu propio PC.
-- Lo que pides a la IA, con los datos y fotogramas que necesita, se envía al servicio que elijas. Al programar con Zernio, el video se sube a Zernio en ese momento, no el día de la publicación. Con Meta, se envía al publicar.
-- De los videos ajenos que analizas se borra el archivo, pero se quedan en tu PC la miniatura, unos fotogramas, la transcripción y el análisis.
+- Enganxa no tiene base de datos. Tus permisos van cifrados en cookies de tu navegador que la página no puede leer.
+- Tus ideas, guiones, chats y proyectos de video se guardan en tu navegador.
+- Lo que pides a la IA, con las transcripciones, los fotogramas y el sonido que necesita, se envía a OpenRouter. El video se sube a Zernio cuando lo publicas o programas.
 
 ## Estado
 
-Es un proyecto personal en desarrollo. Las respuestas automáticas y el análisis de Instagram están probados con una cuenta real. La publicación programada, las respuestas en TikTok, las ideas con Apify y la conexión con Antigravity solo se han probado con simuladores o están sin probar: haz una prueba pequeña antes de confiar en ellas.
+Es un proyecto personal en desarrollo. El calendario y las métricas se han usado con una cuenta real. La IA, Apify y el editor solo se han probado con simuladores y tomas de prueba: empieza con algo pequeño.
 
-## Actualizar
+## Código
 
-Descarga el ZIP nuevo y copia su contenido encima, sin borrar `analizador/datos`. Si TikTok deja de responder: `winget upgrade yt-dlp.yt-dlp`.
-
-## Pruebas
-
-```powershell
-Get-ChildItem analizador\pruebas*.py | ForEach-Object { .venv\Scripts\python.exe -X utf8 $_.FullName }
-```
+- [`web`](web): la web, sin dependencias, en Cloudflare Pages. Pruebas: `node pruebas.mjs` dentro de esa carpeta.
+- [`analizador`](analizador): un panel para Windows, aparte, que funciona en tu PC. [Cómo instalarlo](analizador/README.md).
+- [`marca`](marca): logos y colores.
 
 ## Créditos
 

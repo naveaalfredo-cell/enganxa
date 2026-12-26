@@ -56,5 +56,5 @@ if (-not $bien -or $falta) {
 }
 Write-Host 'Enganxa está lista. Haz doble clic en "Abrir Enganxa.cmd".' -ForegroundColor Green
 if (-not (Get-Command claude -ErrorAction SilentlyContinue) -and -not (Get-Command codex -ErrorAction SilentlyContinue)) {
-    Write-Host 'Para el chat, las ideas, los guiones y la edición con IA te falta Claude Code o Codex. En README.md está cómo ponerlo.' -ForegroundColor Yellow
+    Write-Host 'Para el chat, las ideas, los guiones y la edición con IA te falta Claude Code o Codex. En analizador\README.md está cómo ponerlo.' -ForegroundColor Yellow
 }
